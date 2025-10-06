@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "willRevert",
+				"outputs": [],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Assemblyerror.sol": "AssemblyError"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Assemblyerror.sol": {
+			"keccak256": "0xfa833f1e333e91343b952d4170af7c976cb06dec8ae1451b251909589153a530",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://ab79d119e17cb431538a64115e0c84e6a026c61284823d2c65e46ceea850c807",
+				"dweb:/ipfs/QmTpz7HQC3VQJFGPnGMahWX8qeK6LNDxkqgqBdHxnRGZ4y"
+			]
+		}
+	},
+	"version": 1
+}

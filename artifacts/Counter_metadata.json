@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "count",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "inc",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"CallingOtherContracts.sol": "Counter"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"CallingOtherContracts.sol": {
+			"keccak256": "0x3559a624571efcd8bdf1e7c7ff9d0fd0c699ee232393fde1424fb7283eca516b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f3620117fc25296793a28ad2f8ae22f476d84c6e8a7bd7ebf2d5050293924502",
+				"dweb:/ipfs/QmcQZsbvMWmhGXaCWsT56SNLCfGx2kCkvKQxretemnrRkB"
+			]
+		}
+	},
+	"version": 1
+}

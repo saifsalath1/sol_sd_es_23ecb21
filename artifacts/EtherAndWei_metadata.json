@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "oneEther",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "oneWei",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"etherandwei.sol": "EtherAndWei"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"etherandwei.sol": {
+			"keccak256": "0x1a098f26b7ad5b31e164f74436e7a31401eec93e4dc32095ccb6feb9db262233",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c38c9c428440604c3e2848295f1c64dfbd8660cf1c7768270725d8746000e6ac",
+				"dweb:/ipfs/QmRfmEa1ZUmtb8mxfRbxjx6kLLrdxnMpoSoS4KjgbRVzPY"
+			]
+		}
+	},
+	"version": 1
+}

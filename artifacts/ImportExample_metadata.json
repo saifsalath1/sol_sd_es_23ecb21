@@ -1,0 +1,78 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "a",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "b",
+						"type": "uint256"
+					}
+				],
+				"name": "useAdd",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Import.sol": "ImportExample"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Import.sol": {
+			"keccak256": "0x9df7eadf70ac7027d0a8fa74acc67403ab71b0dcc107ad235f11926f3afee182",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://578fb875571bb59f6508f17a2234578a6508df05362b07f6c0e669db92f8df9a",
+				"dweb:/ipfs/Qmd9aBvLgDdJxmDTEtWyLhgkGgXeNY1yvc2NjpTyDBGn1k"
+			]
+		},
+		"MyLib.sol": {
+			"keccak256": "0x3a9c21f43903a9df6fb0e9fc6c135398c3905af882bf3c03aa9003c014232f36",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://31c78901a5c32f49ec7686cced77b5b2da751334fba475e52e3ecad59c5d6b90",
+				"dweb:/ipfs/QmVNcmdqy6ENQQwWgcs1EBhdWsD9ABsiCSfWWRAY65N8dM"
+			]
+		}
+	},
+	"version": 1
+}

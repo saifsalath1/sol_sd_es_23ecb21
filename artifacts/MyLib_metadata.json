@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"MyLib.sol": "MyLib"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"MyLib.sol": {
+			"keccak256": "0x3a9c21f43903a9df6fb0e9fc6c135398c3905af882bf3c03aa9003c014232f36",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://31c78901a5c32f49ec7686cced77b5b2da751334fba475e52e3ecad59c5d6b90",
+				"dweb:/ipfs/QmVNcmdqy6ENQQwWgcs1EBhdWsD9ABsiCSfWWRAY65N8dM"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,80 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"ropsten:3": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"rinkeby:4": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"kovan:42": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"goerli:5": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "6080604052348015600e575f5ffd5b50606c80601a5f395ff3fe6080604052348015600e575f5ffd5b50600436106026575f3560e01c806373ee93b314602a575b5f5ffd5b60306032565b005b5f5ffdfea2646970667358221220fea40f472f21599ceb69ae3a71b9dad4d67dc172cb59e6ba411954b25be1c7e164736f6c634300081e0033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE CALLVALUE DUP1 ISZERO PUSH1 0xE JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP PUSH1 0x6C DUP1 PUSH1 0x1A PUSH0 CODECOPY PUSH0 RETURN INVALID PUSH1 0x80 PUSH1 0x40 MSTORE CALLVALUE DUP1 ISZERO PUSH1 0xE JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP PUSH1 0x4 CALLDATASIZE LT PUSH1 0x26 JUMPI PUSH0 CALLDATALOAD PUSH1 0xE0 SHR DUP1 PUSH4 0x73EE93B3 EQ PUSH1 0x2A JUMPI JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH1 0x30 PUSH1 0x32 JUMP JUMPDEST STOP JUMPDEST PUSH0 PUSH0 REVERT INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 INVALID LOG4 0xF SELFBALANCE 0x2F 0x21 MSIZE SWAP13 0xEB PUSH10 0xAE3A71B9DAD4D67DC172 0xCB MSIZE DUPN 0xBA COINBASE NOT SLOAD 0xB2 JUMPDEST RJUMPI 0xC7E1 PUSH5 0x736F6C6343 STOP ADDMOD 0x1E STOP CALLER ",
+			"sourceMap": "61:132:0:-:0;;;;;;;;;;;;;;;;;;;"
+		},
+		"deployedBytecode": {
+			"functionDebugData": {
+				"@willRevert_6": {
+					"entryPoint": 50,
+					"id": 6,
+					"parameterSlots": 0,
+					"returnSlots": 0
+				}
+			},
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "6080604052348015600e575f5ffd5b50600436106026575f3560e01c806373ee93b314602a575b5f5ffd5b60306032565b005b5f5ffdfea2646970667358221220fea40f472f21599ceb69ae3a71b9dad4d67dc172cb59e6ba411954b25be1c7e164736f6c634300081e0033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE CALLVALUE DUP1 ISZERO PUSH1 0xE JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP PUSH1 0x4 CALLDATASIZE LT PUSH1 0x26 JUMPI PUSH0 CALLDATALOAD PUSH1 0xE0 SHR DUP1 PUSH4 0x73EE93B3 EQ PUSH1 0x2A JUMPI JUMPDEST PUSH0 PUSH0 REVERT JUMPDEST PUSH1 0x30 PUSH1 0x32 JUMP JUMPDEST STOP JUMPDEST PUSH0 PUSH0 REVERT INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 INVALID LOG4 0xF SELFBALANCE 0x2F 0x21 MSIZE SWAP13 0xEB PUSH10 0xAE3A71B9DAD4D67DC172 0xCB MSIZE DUPN 0xBA COINBASE NOT SLOAD 0xB2 JUMPDEST RJUMPI 0xC7E1 PUSH5 0x736F6C6343 STOP ADDMOD 0x1E STOP CALLER ",
+			"sourceMap": "61:132:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;91:99;;;:::i;:::-;;;170:1;167;160:12"
+		},
+		"gasEstimates": {
+			"creation": {
+				"codeDepositCost": "21600",
+				"executionCost": "73",
+				"totalCost": "21673"
+			},
+			"external": {
+				"willRevert()": "116"
+			}
+		},
+		"methodIdentifiers": {
+			"willRevert()": "73ee93b3"
+		}
+	},
+	"abi": [
+		{
+			"inputs": [],
+			"name": "willRevert",
+			"outputs": [],
+			"stateMutability": "pure",
+			"type": "function"
+		}
+	]
+}

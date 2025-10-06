@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "forever",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "i",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"gaspriceandgas.sol": "Gas"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"gaspriceandgas.sol": {
+			"keccak256": "0xa253daf32da505bf37730efe9746c32cceb57223b2324a56eccbb8edcc104029",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://68022d6501bdb583f7b8965b8ffd74fd9bab17d5fdab8a440dcd0d1ddd97f00f",
+				"dweb:/ipfs/QmTPzaMDXWh5KwfQpJMv8ckJpm8AeZBp2biKzf1VocXyds"
+			]
+		}
+	},
+	"version": 1
+}

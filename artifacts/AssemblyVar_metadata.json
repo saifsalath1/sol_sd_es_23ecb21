@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "y",
+						"type": "uint256"
+					}
+				],
+				"name": "add",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Assemblyvariable.sol": "AssemblyVar"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Assemblyvariable.sol": {
+			"keccak256": "0xfcc2f0be72a59003dd1302797ee5d551ab5fea762914517a1d6f1c805c8f5ea1",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://d5d26f0f69821fac8f22d7595cd07d0de603a1c95720da174414b4888fdb695d",
+				"dweb:/ipfs/QmWv95DYsQej9ZFsUjr6ziWKAuLCqzZ2LPGmCHN6ikLucu"
+			]
+		}
+	},
+	"version": 1
+}

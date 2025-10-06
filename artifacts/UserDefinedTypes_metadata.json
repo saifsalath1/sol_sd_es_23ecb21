@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "unwrap",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "x",
+				"outputs": [
+					{
+						"internalType": "MyUint",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"UserDefinedTypes.sol": "UserDefinedTypes"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"UserDefinedTypes.sol": {
+			"keccak256": "0x905c22ce7650ff12a47b15ed001b5ce7f7faecaba8a14f559cb2ab83aa8b584d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f0abdb417dc9c24abd36409589391f1a5e267cd38dbb9874602c242cd23880f1",
+				"dweb:/ipfs/QmY1uKWqf3hHGBWkrGssv8t77Fo7cfqBbCyt8bfzVxMK7C"
+			]
+		}
+	},
+	"version": 1
+}
